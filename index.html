@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Thrifty Planets – Curated pre-loved fashion. Shop unique vintage tops, graphic tees, and everyday essentials at unbeatable prices.">
+  <title>Thrifty Planets – Curated Pre-Loved Fashion</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cabin:wght@400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ====== Announcement Bar ====== -->
+  <div class="announcement-bar" id="announcement-bar">
+    Free Delivery on Orders Above Rs.3,000 &nbsp;|&nbsp; <a href="#sale-section">Summer Clearance – Up to 50% Off</a>
+  </div>
+
+  <!-- ====== Header ====== -->
+  <header class="site-header" id="site-header">
+    <div class="header-inner">
+      <!-- Mobile Toggle -->
+      <button class="mobile-menu-toggle" id="mobile-menu-toggle" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <!-- Logo -->
+      <a href="#" class="header-logo" id="header-logo">
+        <span class="logo-icon">🌍</span> thrifty planets
+      </a>
+
+      <!-- Desktop Nav -->
+      <nav class="header-nav" id="header-nav" aria-label="Primary navigation">
+        <a href="#" class="nav-link">New Arrivals</a>
+        <a href="#" class="nav-link sale-link">Sale</a>
+        <a href="#" class="nav-link">Tops</a>
+        <a href="#" class="nav-link">Basics</a>
+        <a href="#" class="nav-link">Ready To Wear</a>
+        <a href="#" class="nav-link">Accessories</a>
+        <a href="#" class="nav-link">Kids</a>
+      </nav>
+
+      <!-- Header Actions -->
+      <div class="header-actions">
+        <button class="header-action-btn" id="search-btn" aria-label="Search">
+          <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        </button>
+        <button class="header-action-btn" aria-label="Account">
+          <svg viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+        </button>
+        <button class="header-action-btn" id="cart-btn" aria-label="Cart">
+          <svg viewBox="0 0 24 24"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+          <span class="cart-count" id="cart-count" style="display:none;">0</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Secondary Nav Row -->
+    <nav class="header-nav-secondary" id="header-nav-secondary" aria-label="Secondary navigation">
+      <a href="#" class="nav-link">Lookbook</a>
+      <a href="#" class="nav-link">Style Guide</a>
+    </nav>
+  </header>
+
+  <!-- ====== Mobile Drawer ====== -->
+  <div class="mobile-overlay" id="mobile-overlay"></div>
+  <aside class="mobile-drawer" id="mobile-drawer" aria-label="Mobile navigation">
+    <div class="mobile-drawer-header">
+      <span class="header-logo"><span class="logo-icon">🌍</span> thrifty planets</span>
+      <button class="mobile-drawer-close" id="mobile-drawer-close" aria-label="Close menu">
+        <svg viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+    </div>
+    <ul class="mobile-nav-list">
+      <li class="mobile-nav-item">New Arrivals <svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg></li>
+      <li class="mobile-nav-item sale-link">Sale <svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg></li>
+      <li class="mobile-nav-item">Tops <svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg></li>
+      <li class="mobile-nav-item">Basics <svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg></li>
+      <li class="mobile-nav-item">Ready To Wear <svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg></li>
+      <li class="mobile-nav-item">Accessories <svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg></li>
+      <li class="mobile-nav-item">Kids <svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg></li>
+      <li class="mobile-nav-item">Lookbook <svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg></li>
+      <li class="mobile-nav-item">Style Guide <svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg></li>
+    </ul>
+  </aside>
+
+  <!-- ====== Search Drawer ====== -->
+  <div class="search-overlay" id="search-overlay"></div>
+  <div class="search-drawer" id="search-drawer">
+    <div class="search-drawer-inner">
+      <input type="text" id="search-input" placeholder="Search for tops, tees, vintage…" aria-label="Search products">
+      <button class="search-drawer-close" id="search-close" aria-label="Close search">
+        <svg viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+    </div>
+  </div>
+
+  <!-- ====== Cart Drawer ====== -->
+  <div class="cart-overlay" id="cart-overlay"></div>
+  <aside class="cart-drawer" id="cart-drawer" aria-label="Shopping cart">
+    <div class="cart-drawer-header">
+      <h3>Your Cart</h3>
+      <button class="cart-drawer-close" id="cart-close" aria-label="Close cart">
+        <svg viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+    </div>
+    <div class="cart-drawer-body" id="cart-body">
+      <div class="cart-empty">
+        <svg viewBox="0 0 24 24"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+        <p>Your cart is empty</p>
+      </div>
+    </div>
+    <div class="cart-drawer-footer" id="cart-footer" style="display:none;">
+      <div class="cart-total">
+        <span>Subtotal</span>
+        <span class="cart-total-amount">Rs.0</span>
+      </div>
+      <button class="cart-checkout-btn" id="checkout-btn">Proceed to Checkout</button>
+    </div>
+  </aside>
+
+  <!-- ====== Quick View Modal ====== -->
+  <div class="quickview-overlay" id="quickview-overlay">
+    <div class="quickview-modal">
+      <button class="quickview-close" id="quickview-close" aria-label="Close quick view">
+        <svg viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+      <div class="quickview-img">
+        <img id="qv-img" src="" alt="">
+      </div>
+      <div class="quickview-info">
+        <h2 id="qv-title"></h2>
+        <div class="price" id="qv-price"></div>
+        <p class="description" id="qv-desc"></p>
+        <button class="quickview-add-btn" id="qv-add-btn">Add to Cart</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ====== Toast ====== -->
+  <div class="toast" id="toast"></div>
+
+  <!-- ====== MAIN CONTENT ====== -->
+  <main>
+
+    <!-- ====== Hero Slider ====== -->
+    <section class="hero-section" id="hero-section">
+      <div class="hero-slider">
+        <div class="hero-slide active">
+          <img src="images/hero-banner.png" alt="The Thrift Edit – Summer Collection '26">
+          <div class="hero-overlay">
+            <span class="hero-label">the</span>
+            <h1 class="hero-title">Thrift Edit</h1>
+            <span class="hero-subtitle">Curated Picks · Summer '26</span>
+          </div>
+        </div>
+        <div class="hero-slide">
+          <img src="images/product-5.jpeg" alt="New In – Tie-Dye Collection">
+          <div class="hero-overlay">
+            <span class="hero-label">just dropped</span>
+            <h1 class="hero-title">Color Burst</h1>
+            <span class="hero-subtitle">Tie-Dye Essentials · Limited Stock</span>
+          </div>
+        </div>
+        <div class="hero-slide">
+          <img src="images/product-6.jpeg" alt="Sale – Up to 50% Off">
+          <div class="hero-overlay">
+            <span class="hero-label">clearance</span>
+            <h1 class="hero-title">Big Sale</h1>
+            <span class="hero-subtitle">Up to 50% Off · While Stocks Last</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero-dots">
+        <button class="hero-dot active" aria-label="Slide 1"></button>
+        <button class="hero-dot" aria-label="Slide 2"></button>
+        <button class="hero-dot" aria-label="Slide 3"></button>
+      </div>
+    </section>
+
+    <!-- ====== Popular Categories ====== -->
+    <section class="categories-section fade-up" id="categories-section">
+      <div class="container">
+        <h2 class="section-title">Popular Categories</h2>
+        <div class="categories-grid">
+          <div class="category-card">
+            <div class="category-img"><img src="images/category-tops.png" alt="Women's Tops" loading="lazy"></div>
+            <span class="category-name">Women's Tops</span>
+          </div>
+          <div class="category-card">
+            <div class="category-img"><img src="images/product-7.jpeg" alt="Sale Picks" loading="lazy"></div>
+            <span class="category-name">Sale Picks</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====== Now Trending ====== -->
+    <section class="trending-section fade-up" id="trending-section">
+      <div class="container">
+        <div class="trending-header">
+          <h2 class="section-title">Now Trending</h2>
+          <div class="trending-tabs">
+            <button class="trending-tab active" data-category="readyToWear">Ready To Wear</button>
+            <button class="trending-tab" data-category="women">Women</button>
+          </div>
+        </div>
+        <div class="product-grid" id="trending-grid">
+          <!-- Products rendered by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ====== The Home Edit ====== -->
+    <section class="home-edit-section fade-up" id="home-edit-section">
+      <div class="container">
+        <h2 class="section-title">The Home Edit</h2>
+        <p class="section-subtitle">Elevate everyday living with curated pre-loved home textiles, accessories, and comfort essentials—crafted for style, warmth, and sustainability.</p>
+        <div class="home-edit-grid">
+          <div class="home-edit-card">
+            <img src="images/product-3.jpeg" alt="Cozy Throws & Cushions" loading="lazy">
+          </div>
+          <div class="home-edit-card">
+            <img src="images/product-5.jpeg" alt="Handmade Table Linens" loading="lazy">
+          </div>
+          <div class="home-edit-card">
+            <img src="images/product-7.jpeg" alt="Vintage Décor" loading="lazy">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====== Sale Section ====== -->
+    <section class="sale-section fade-up" id="sale-section">
+      <div class="container">
+        <h2 class="section-title">Sale</h2>
+        <div class="product-grid sale-grid" id="sale-grid">
+          <!-- Products rendered by JS -->
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ====== Footer ====== -->
+  <footer class="site-footer" id="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <!-- Column 1: Account -->
+        <div class="footer-col">
+          <h4 class="footer-heading">My Account</h4>
+          <div class="footer-links">
+            <a href="#">Login</a>
+            <a href="#">Create Account</a>
+            <a href="#">Account Info</a>
+            <a href="#">Order History</a>
+            <a href="#">Order Tracking</a>
+          </div>
+        </div>
+
+        <!-- Column 2: Customer Care -->
+        <div class="footer-col">
+          <h4 class="footer-heading">Customer Care</h4>
+          <div class="footer-links">
+            <a href="#">Returns & Exchange Policy</a>
+            <a href="#">Shipping Policy</a>
+            <a href="#">Privacy Policy</a>
+            <a href="#">Size Guide</a>
+            <a href="#">FAQ</a>
+            <a href="#">Store Locator</a>
+            <a href="#">Contact</a>
+            <a href="#">Blog</a>
+          </div>
+        </div>
+
+        <!-- Column 3: Social -->
+        <div class="footer-col">
+          <h4 class="footer-heading">Find Us On</h4>
+          <div class="footer-links">
+            <a href="#">Facebook</a>
+            <a href="#">Instagram</a>
+            <a href="#">WhatsApp</a>
+          </div>
+          <div class="footer-social" style="margin-top:16px;">
+            <a href="#" aria-label="Facebook">
+              <svg viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+            </a>
+            <a href="#" aria-label="Instagram">
+              <svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            </a>
+            <a href="#" aria-label="WhatsApp">
+              <svg viewBox="0 0 24 24"><path d="M21 11.5a8.38 8.38 0 01-.9 3.8 8.5 8.5 0 01-7.6 4.7 8.38 8.38 0 01-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 01-.9-3.8 8.5 8.5 0 014.7-7.6 8.38 8.38 0 013.8-.9h.5a8.48 8.48 0 018 8v.5z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Column 4: Newsletter -->
+        <div class="footer-col footer-newsletter">
+          <h4 class="footer-heading">Signup for Thrifty Planets Newsletter</h4>
+          <p>By entering your email address below you consent to receiving our newsletter with curated collections, events, and notifications. Your details are subject to our Privacy Policy.</p>
+          <form class="newsletter-form" id="newsletter-form">
+            <input type="email" placeholder="Enter Your Email Address…" required aria-label="Email address">
+            <button type="submit">Submit</button>
+          </form>
+          <form class="whatsapp-form" id="whatsapp-form">
+            <input type="tel" placeholder="WhatsApp Number" aria-label="WhatsApp number">
+            <button type="submit">Send</button>
+          </form>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Thrifty Planets. All rights reserved. Sustainable fashion, one piece at a time.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Script -->
+  <script src="script.js"></script>
+</body>
+</html>
